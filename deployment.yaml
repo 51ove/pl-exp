@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
       - name: simple-echo
-        image: 51ove/jnlp-agent-sample:latest
+        image: 51ove/simple-echo:latest
         ports:
         - containerPort: 80
